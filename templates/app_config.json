@@ -1,0 +1,14 @@
+{
+  "_comment": "مصدر الحقيقة الوحيد لاسم التطبيق ورابطه — لا تكتبهما من الذاكرة أبداً",
+  "app_name": {
+    "ar": "موداترس",
+    "en": "Modetaris",
+    "th": "Modetaris"
+  },
+  "app_download_url": "https://download-4ma.pages.dev",
+  "app_mention_in_video": true,
+  "app_url_in_video": false,
+  "video_text_note": "داخل الفيديو يُذكر اسم التطبيق فقط — الرابط في الوصف حصراً (قاعدة G4)",
+  "description_note_ar": "المود متوفر في تطبيق موداترس — رابط تحميل التطبيق في الوصف",
+  "game": "Minecraft"
+}

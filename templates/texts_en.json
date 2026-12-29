@@ -1,0 +1,44 @@
+{
+  "_comment": "English text bank (casual American). Rotate variations between videos. {mod_name} is replaced. Letters, digits and spaces only (rule G5).",
+  "language": "en",
+  "dialect": "american",
+  "opening": [
+    "Yo what's up guys today we are checking out the {mod_name} mod",
+    "What is up everybody today we got the {mod_name} mod",
+    "Welcome back guys today we are taking a look at {mod_name}"
+  ],
+  "feature": [
+    "This mod adds so many terrifying creatures",
+    "The creatures in this mod are insanely scary",
+    "This mod adds creatures you wont believe",
+    "Straight up nightmare fuel added by this mod"
+  ],
+  "showcase": [
+    "Let me show you a quick showcase of this mod",
+    "Time to see this mod in action",
+    "Let's jump straight into it",
+    "Watch this thing in action"
+  ],
+  "extra": [
+    "The details on this are crazy",
+    "Look how it moves",
+    "This is straight up terrifying",
+    "The vibe this mod gives is unreal"
+  ],
+  "cta_description": [
+    "The mod link will be in the description",
+    "You can grab the mod from the description below",
+    "Mod download link is down below"
+  ],
+  "app": [
+    "You can find all our mods on the Modetaris app",
+    "Every mod we make is on the Modetaris app",
+    "All mods are available in the Modetaris app"
+  ],
+  "rules": [
+    "Pick one variation per section per video",
+    "Never repeat the same variations in consecutive videos",
+    "Keep it short and punchy",
+    "Apostrophes are allowed in English contractions only"
+  ]
+}
