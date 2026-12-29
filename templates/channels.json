@@ -1,57 +1,74 @@
 {
-  "_comment": "قنوات النشر — الوكيل ينتج نسخة مستقلة لكل قناة active=true. يمكنك إضافة عدة قنوات لنفس اللغة: أضف صفاً جديداً بمعرف مختلف وفعّله عند الحاجة. قنوات نفس اللغة يجب أن تتمايز كلياً (قاعدة G13). الحقل font: auto = اختيار تلقائي مدوَّر من مجلد fonts/<اللغة>، والاحتياطي في font_fallback.",
-  "defaults": {
-    "format": "16:9",
-    "resolution": "1920x1080",
-    "fps": 30,
-    "target_duration_sec": [
-      60,
-      "any"
-    ],
-    "platform": "youtube_longform",
-    "_note_new": "الافتراضي فيديو عادي أفقي: دقيقة على الأقل وأي مدة أطول حسب المادة بلا تطويل قسري (G14). الشورتس 9:16 بمدة 30-60 ث تُنتج فقط بطلب صريح من المالك."
+ "_comment": "قنوات النشر — الوكيل ينتج نسخة مستقلة لكل قناة active=true. يمكنك إضافة عدة قنوات لنفس اللغة: أضف صفاً جديداً بمعرف مختلف وفعّله عند الحاجة. قنوات نفس اللغة يجب أن تتمايز كلياً (قاعدة G13). الحقل font: auto = اختيار تلقائي مدوَّر من مجلد fonts/<اللغة>، والاحتياطي في font_fallback.",
+ "defaults": {
+  "format": "16:9",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "target_duration_sec": [
+   60,
+   "any"
+  ],
+  "platform": "youtube_longform",
+  "_note_new": "الافتراضي فيديو عادي أفقي: دقيقة على الأقل وأي مدة أطول حسب المادة بلا تطويل قسري (G14). الشورتس 9:16 بمدة 30-60 ث تُنتج فقط بطلب صريح من المالك."
+ },
+ "channels": [
+  {
+   "id": "ar-main",
+   "language": "ar",
+   "dialect": "saudi",
+   "text_templates": "templates/texts_ar.json",
+   "font": "auto",
+   "font_fallback": "Changa",
+   "direction": "rtl",
+   "active": true,
+   "publish": {
+    "publish_channel": "kimr Mod",
+    "youtube_channel_id": "UCx9xHYljZFsCiZPlVVkbzhw",
+    "schedule": "09:00 Asia/Riyadh"
+   },
+   "publish_tool": "OmniCast (CONTEXT/10_PUBLISHING.md)"
   },
-  "channels": [
-    {
-      "id": "ar-main",
-      "language": "ar",
-      "dialect": "saudi",
-      "text_templates": "templates/texts_ar.json",
-      "font": "auto",
-      "font_fallback": "Changa",
-      "direction": "rtl",
-      "active": true
-    },
-    {
-      "id": "en-main",
-      "language": "en",
-      "dialect": "american",
-      "text_templates": "templates/texts_en.json",
-      "font": "auto",
-      "font_fallback": "Bebas Neue",
-      "direction": "ltr",
-      "active": true
-    },
-    {
-      "id": "th-main",
-      "language": "th",
-      "dialect": "central_thai",
-      "text_templates": "templates/texts_th.json",
-      "font": "auto",
-      "font_fallback": "Kanit",
-      "direction": "ltr",
-      "active": true
-    },
-    {
-      "id": "ar-shorts-2",
-      "language": "ar",
-      "dialect": "saudi",
-      "text_templates": "templates/texts_ar.json",
-      "font": "auto",
-      "font_fallback": "Lalezar",
-      "direction": "rtl",
-      "active": false,
-      "_note": "مثال قناة عربية ثانية — فعّلها (active=true) عند طلب فيديو ثاني للعربية، مع وجوب التمايز الكامل عن ar-main"
-    }
-  ]
+  {
+   "id": "en-main",
+   "language": "en",
+   "dialect": "american",
+   "text_templates": "templates/texts_en.json",
+   "font": "auto",
+   "font_fallback": "Bebas Neue",
+   "direction": "ltr",
+   "active": true,
+   "publish": {
+    "publish_channel": "Modetaris",
+    "youtube_channel_id": "UCi1WaeVQtv-cLsD5AzDgU6g",
+    "schedule": "09:00 America/New_York"
+   },
+   "publish_tool": "OmniCast (CONTEXT/10_PUBLISHING.md)"
+  },
+  {
+   "id": "th-main",
+   "language": "th",
+   "dialect": "central_thai",
+   "text_templates": "templates/texts_th.json",
+   "font": "auto",
+   "font_fallback": "Kanit",
+   "direction": "ltr",
+   "active": true,
+   "publish": {
+    "schedule": "09:00 Asia/Bangkok"
+   },
+   "publish_tool": "OmniCast (CONTEXT/10_PUBLISHING.md)"
+  },
+  {
+   "id": "ar-shorts-2",
+   "language": "ar",
+   "dialect": "saudi",
+   "text_templates": "templates/texts_ar.json",
+   "font": "auto",
+   "font_fallback": "Lalezar",
+   "direction": "rtl",
+   "active": false,
+   "_note": "مثال قناة عربية ثانية — فعّلها (active=true) عند طلب فيديو ثاني للعربية، مع وجوب التمايز الكامل عن ar-main"
+  }
+ ],
+ "_comment_publish": "publish: القناة الحقيقية على يوتيوب لكل نسخة إنتاج (G19) — النشر صباحاً بتوقيت الجمهور عبر OmniCast. معرف القناة على يوتيوب ثابت حتى لو غيّر المالك اسمها."
 }

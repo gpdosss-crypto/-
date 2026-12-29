@@ -120,12 +120,21 @@ outputs/2026-12-29_scary-mobs-mod/
 ├── shots.json             ← اللقطات المختارة
 ├── ar-main/
 │   ├── final.mp4          ← النسخة العربية
-│   └── metadata.json      ← عنوان + وصف + هاشتاقات
+│   ├── metadata.json      ← عنوان + وصف + هاشتاقات + موعد الجدولة
+│   └── thumbnail.jpg      ← صورة مصغرة 1280x720 (G18)
 ├── en-main/
 │   ├── final.mp4
-│   └── metadata.json
+│   ├── metadata.json
+│   └── thumbnail.jpg
 ├── th-main/
 │   ├── final.mp4
 │   └── metadata.json
 └── report.md              ← تقرير التسليم (يتضمن الكروما والخط المستخدمين لكل قناة)
 ```
+
+
+---
+
+## مرحلة النشر (بعد التسليم)
+
+بعد اجتياز الفحص النهائي: أنشئ الصورة المصغرة (G18) ثم جدوِل النشر صباحا بتوقيت الجمهور عبر OmniCast (G19) — المسار الكامل في `CONTEXT/10_PUBLISHING.md`. القنوات الحقيقية: العربية → قناة kimr Mod، الإنجليزية → قناة Modetaris، التايلندية → حسب توجيه المالك.
