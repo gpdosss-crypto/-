@@ -23,8 +23,20 @@
         { "file": "pop_04_punchy.mp3", "duration_sec": 0.72, "note": "pop حاد سريع — للنصوص المتتابعة" }
       ]
     },
-    "transition": { "folder": "sfx/transition", "use_case": "انتقالات المشاهد القوية باعتدال", "files": [] },
-    "subscribe": { "folder": "sfx/subscribe", "use_case": "مصاحبة كليب الاشتراك الكروما", "files": [] },
+    "transition": {
+      "folder": "sfx/transition",
+      "use_case": "انتقالات المشاهد القوية باعتدال",
+      "files": [
+        { "file": "transition_01_swoosh.wav", "duration_sec": 1.10, "note": "سويش منخفض النبرة بصعود وهبوط — لانتقالات المشاهد القوية" }
+      ]
+    },
+    "subscribe": {
+      "folder": "sfx/subscribe",
+      "use_case": "مصاحبة كليب الاشتراك الكروما",
+      "files": [
+        { "file": "subscribe_01_retro_notification.wav", "duration_sec": 1.47, "note": "رنة تنبيه بأسلوب ألعاب الرترو 8-بت — مثالية لمصاحبة كليب الاشتراك" }
+      ]
+    },
     "horror": { "folder": "sfx/horror", "use_case": "أجواء رعب للمودات المرعبة — بلا أي طابع موسيقي", "files": [] },
     "ui": { "folder": "sfx/ui", "use_case": "نقرات وأزرار", "files": [] },
     "impact": { "folder": "sfx/impact", "use_case": "ارتطامات وصدمات لحظات الظهور", "files": [] },

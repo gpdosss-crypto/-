@@ -32,3 +32,5 @@
 - `sfx/pop/pop_02_short.mp3` — بوب قصير (0.97 ث)
 - `sfx/pop/pop_03_reverb.mp3` — بوب بصدى (3.9 ث — للافتتاحيات فقط)
 - `sfx/pop/pop_04_punchy.mp3` — بوب حاد (0.72 ث)
+- `sfx/transition/transition_01_swoosh.wav` — سويش انتقال منخفض النبرة (1.1 ث)
+- `sfx/subscribe/subscribe_01_retro_notification.wav` — رنة تنبيه رترو 8-بت لكليب الاشتراك (1.47 ث)
